@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I’m Sriram T
 
-<!--
-**srii-exe/srii-exe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a cybersecurity graduate based in Coimbatore, India, looking for an entry-level **SOC Analyst** role. I earned my B.E. in Computer Science and Engineering (Cyber Security) from Karpagam College of Engineering in 2025.
 
-Here are some ideas to get you started:
+I use Python to study network traffic. My projects explore a question I want to keep working on in a SOC team — when does unusual traffic warrant an investigation?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | What I built |
+| --- | --- |
+| [Advanced IDPS Suite](https://github.com/srii-exe/Advanced-IDPS-Suite) | A Windows prototype combining network and Bluetooth monitoring for my final-year project. |
+| [Wi-Fi deauthentication detector](https://github.com/srii-exe/DOS_Attack_Detector) | A Python and Scapy tool that counts deauthentication frames to flag activity worth reviewing. |
+
+## Skills and interests
+
+- **Hands-on tools** — Python, Scapy, Wireshark, Git, Windows and Linux
+- **Learning goals** — alert triage, log correlation and incident documentation
+- **Community** — I led a workshop at my college’s Dhruva event on reducing the risk of common cyberattacks.
+
+I’m open to roles in Coimbatore, Chennai, Bengaluru, Hyderabad and Mumbai.
+
+[LinkedIn](https://www.linkedin.com/in/sriram-thangaraj-23099a307/) · [Personal portfolio](https://srii-exe.github.io/Portfolio/)
